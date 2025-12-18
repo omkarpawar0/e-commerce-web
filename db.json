@@ -1,0 +1,64 @@
+{
+  "seller": [
+    {
+      "id": "fd9a",
+      "name": "Omkar",
+      "password": "ffd",
+      "email": "fsdf"
+    },
+    {
+      "id": "dd2d",
+      "name": "Omkar Pawar",
+      "password": "ioj",
+      "email": "uh"
+    },
+    {
+      "id": "b716",
+      "name": "fef",
+      "password": "sdf",
+      "email": "fsd"
+    },
+    {
+      "id": "4cc3",
+      "name": "Omkar Pawar",
+      "password": "ki",
+      "email": "kj"
+    },
+    {
+      "id": "69b5",
+      "name": "fsd",
+      "password": "fsd",
+      "email": "fsdf"
+    },
+    {
+      "id": "e5c8",
+      "name": "",
+      "password": "",
+      "email": ""
+    },
+    {
+      "id": "a370",
+      "name": "Omkar",
+      "password": "dfsdf",
+      "email": "fsdf"
+    },
+    {
+      "id": "9d8e",
+      "name": "frdg",
+      "password": "gfdg",
+      "email": "gdf"
+    },
+    {
+      "id": "9b11",
+      "name": "gdfg",
+      "password": "dafas",
+      "email": "sdf"
+    },
+    {
+      "id": "7bdc",
+      "name": "sdff",
+      "password": "fsdf",
+      "email": "fsd"
+    }
+  ]
+}
