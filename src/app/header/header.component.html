@@ -1,20 +1,20 @@
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
     <div class="container-fluid">
-        <a class="navbar-brand text-primary" href="#">Navbar</a>
+        <a class="navbar-brand text-primary" href="#">E-Comm</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
             aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div class="w-50">
+        <div class="w-50" *ngIf="menuType === 'default'">
             <form class="d-flex collapse navbar-collapse mx-5 ">
                 <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
                 <button class="btn btn-outline-primary" type="submit">Search</button>
             </form>
         </div>
 
-        <div class="" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <div class="" [ngSwitch]="menuType" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0" *ngSwitchCase="'default'">
                 <li class="nav-item">
                     <a class="nav-link active" routerLink="/" aria-current="page">Home</a>
                 </li>
@@ -26,9 +26,32 @@
                     <a class="nav-link" href="#">Login</a>
                 </li>
 
+                <li class="nav-item">
+                    <a class="nav-link" (click)="logout()">Logout</a>
+                </li>
+
 
                 <li class="nav-item">
                     <a class="nav-link" href="#">Cart(0)</a>
+                </li>
+
+            </ul>
+
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0" *ngSwitchCase="'seller'">
+                <li class="nav-item">
+                    <a class="nav-link active" routerLink="/" aria-current="page">Product List</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/seller-auth">Add product</a>
+                </li> 
+                <li class="nav-item">
+                    <a class="nav-link" (click)="logout()">Logout</a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Seller Name</a>
                 </li>
 
             </ul>
